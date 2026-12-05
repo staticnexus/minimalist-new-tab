@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>New Tab</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="newtab.css">
+</head>
+<body>
+  <main>
+    <div id="clock" aria-hidden="true"></div>
+    <h1 id="logo"></h1>
+    <form id="searchForm" autocomplete="off">
+      <span class="prompt" aria-hidden="true">&gt;</span>
+      <input id="q" name="q" type="text" spellcheck="false" autofocus aria-label="Search">
+      <button type="submit" aria-label="Search">&#9166;</button>
+    </form>
+  </main>
+
+  <button id="gear" type="button" title="Customize" aria-label="Customize">[ ... ]</button>
+
+  <aside id="panel" hidden>
+    <header>
+      <span>CUSTOMIZE</span>
+      <button id="closePanel" type="button" aria-label="Close">[x]</button>
+    </header>
+
+    <section>
+      <h2>Theme</h2>
+      <div id="themeGrid"></div>
+    </section>
+
+    <section>
+      <h2>Logo</h2>
+      <label>Text
+        <input type="text" data-key="logoText" maxlength="24">
+      </label>
+      <label>Font
+        <select data-key="fontPreset" id="fontPreset"></select>
+      </label>
+      <label id="customFontRow" hidden>System font name (must be installed on your computer)
+        <input type="text" data-key="customFont" placeholder="e.g. JetBrains Mono">
+      </label>
+      <div id="uploadRow" hidden>
+        <label>Upload font file (.ttf .otf .woff .woff2)
+          <input type="file" id="fontFile" accept=".ttf,.otf,.woff,.woff2,font/ttf,font/otf,font/woff,font/woff2" multiple>
+        </label>
+        <div id="uploadMsg" role="status"></div>
+        <ul id="fontList"></ul>
+      </div>
+      <label>Size <output data-out="logoSize"></output>
+        <input type="range" data-key="logoSize" min="24" max="200" step="1">
+      </label>
+      <label>Weight <output data-out="logoWeight"></output>
+        <input type="range" data-key="logoWeight" min="100" max="900" step="100">
+      </label>
+      <label>Letter spacing <output data-out="logoSpacing"></output>
+        <input type="range" data-key="logoSpacing" min="-8" max="40" step="1">
+      </label>
+      <label>Color
+        <select data-key="logoColor">
+          <option value="accent">Theme accent</option>
+          <option value="text">Theme text</option>
+          <option value="multi">Multicolor (theme palette)</option>
+        </select>
+      </label>
+      <label class="check"><input type="checkbox" data-key="uppercase"> Uppercase</label>
+      <label class="check"><input type="checkbox" data-key="cursor"> Blinking cursor</label>
+    </section>
+
+    <section>
+      <h2>Search</h2>
+      <label>Engine
+        <select data-key="engine" id="engineSel"></select>
+      </label>
+      <label>Width <output data-out="searchWidth"></output>
+        <input type="range" data-key="searchWidth" min="320" max="1000" step="10">
+      </label>
+      <label class="check"><input type="checkbox" data-key="searchUsesLogoFont"> Use logo font in search bar</label>
+      <label class="check"><input type="checkbox" data-key="showClock"> Show clock</label>
+    </section>
+
+    <section>
+      <button id="reset" type="button">Reset to defaults</button>
+    </section>
+  </aside>
+
+  <script src="themes.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
