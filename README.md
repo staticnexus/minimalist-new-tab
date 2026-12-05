@@ -8,7 +8,7 @@ A minimalist Chrome new tab page: sharp-edged search bar, customizable logo text
 3. Unzip `icons.zip` and `fonts.zip` (for the extension icon and to allow fonts to function)
 4. Since the icons and fonts folders each have a second icons and fonts folder, put the actual second icons and fonts folders in `minimalist-new-tab-v-0.01`, if the folders are: `fonts (1)` and `icons (1)`, delete the previous folder `fonts` and `icons`, afterwards, rename `fonts (1)` and `icons (1)` to `fonts` and `icons`
 5. Open `chrome://extensions` and enable **Developer mode** (top right).
-6. Click **Load unpacked** and choose the `minimalist-new-tab-ne-google` folder.
+6. Click **Load unpacked** and choose the `minimalist-new-tab-v-0.01` folder.
 7. Open a new tab.
 
 ## Customize
