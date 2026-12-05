@@ -4,10 +4,10 @@ A minimalist Chrome new tab page: sharp-edged search bar, customizable logo text
 
 ## Install (unpacked)
 
-1. Unzip `minimalist-new-tab-main.zip` (you get a `minimalist-new-tab-main` folder).
+1. Unzip `minimalist-new-tab-neo-google.zip` (you get a `minimalist-new-tab-neo-google` folder).
 2. Unzip `icons.zip` and `fonts.zip` (for the extension icon and to allow fonts to function)
 3. Open `chrome://extensions` and enable **Developer mode** (top right).
-4. Click **Load unpacked** and choose the `minimalist-new-tab-main` folder.
+4. Click **Load unpacked** and choose the `minimalist-new-tab-ne-google` folder.
 5. Open a new tab.
 
 ## Customize
